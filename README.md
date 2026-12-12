@@ -85,13 +85,15 @@ answers those questions so merchandising, inventory and marketing decisions can 
 
 ## 5. Dashboard Preview
 ### Home Page
-> *Screenshot pending - add `assets/home-page.png` to the repository.*
+<img width="2720" height="1530" alt="Gemini_Generated_Image_u48xngu48xngu48x" src="https://github.com/user-attachments/assets/45da056b-c7d9-480d-8112-61823f6db53f" />
+
 
 ### Page 1 - Sales Overview
-> *Screenshot pending - add `assets/sales-overview.png` to the repository.*
+<img width="2720" height="1530" alt="Gemini_Generated_Image_u48xngu48xngu48x (1)" src="https://github.com/user-attachments/assets/eab539ab-a29b-46c5-82aa-662d0e3be423" />
+
 
 ### Page 2 - Product Analysis
-> *Screenshot pending - add `assets/product-analysis.png` to the repository.*
+<img width="2720" height="1530" alt="Gemini_Generated_Image_u48xngu48xngu48x (2)" src="https://github.com/user-attachments/assets/5b30be3f-3fcf-4547-8b81-b4e6e437fe82" />
 
 ---
 
